@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Orbitron:wght@400;700&display=swap');
+
+body {
+    background-color: #0f1014;
+    color: #c5c6c7;
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #1c1e24;
+    padding: 40px;
+    border-radius: 4px;
+    box-shadow: 0 0 25px rgba(0, 191, 255, 0.1);
+    text-align: center;
+    max-width: 600px;
+    border: 1px solid #00bfff;
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #00bfff;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+#answers-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.answer-btn {
+    background-color: #2a2d34;
+    color: #c5c6c7;
+    border: 1px solid #4f535c;
+    padding: 15px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s, border-color 0.3s;
+    text-align: left;
+}
+
+.answer-btn:hover {
+    background-color: #3b3e47;
+    border-color: #00bfff;
+}
+
+.result-container h2 {
+    color: #00bfff;
+    font-size: 2.2em;
+    margin-bottom: 20px;
+}
+
+.course-subtitle {
+    margin-top: -15px;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#result-final-course {
+    color: #20c20e;
+    font-size: 1.8em;
+    margin-bottom: 25px;
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+}
+
+hr {
+    border-color: #4f535c;
+    margin: 30px 0;
+}
+
+.chart-container {
+    position: relative;
+    width: 90%;
+    max-width: 400px;
+    margin: 20px auto;
+}
